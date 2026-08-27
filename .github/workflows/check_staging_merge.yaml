@@ -3,7 +3,7 @@ name: Staging into main
 on:
   pull_request:
     branches:
-      - main
+      - "main"
 
 jobs:
   check_staging_to_main:
