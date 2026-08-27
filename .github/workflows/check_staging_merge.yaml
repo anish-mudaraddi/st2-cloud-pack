@@ -10,5 +10,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check if source is staging
-        if: github.head_ref == 'staging' || github.head_ref == 'prod-promotion'
-        run: echo "PR is from staging to main"
+        if: github.head_ref != 'staging' && github.head_ref != 'prod-promotion'
+        run: exit 1
